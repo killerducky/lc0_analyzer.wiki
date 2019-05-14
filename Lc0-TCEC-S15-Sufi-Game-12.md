@@ -1,4 +1,4 @@
-Lc0 blundered 67.Kf3? The sequence is very long and Lc0 has trouble evaluating it correctly until much deeper. A few interesting spots:
+Lc0 blundered 67.Kf3? The sequence is very long and Lc0 has trouble evaluating it correctly until around black 75 (17 plies later!). A few interesting spots:
 
 * Slow to find 70...Bd3 -- 10K nodes to find, 100K nodes still equal, shortly after goes to +1 (-1 for Lc0).
 
